@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#10251f">
+  <title>Merry Moments — Christmas Card Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">✳</span><span>MERRY<span class="brand-light">MOMENTS</span></span></a>
+    <div class="top-actions"><span class="top-note">A LITTLE CHRISTMAS MAGIC ✦</span><button id="music-toggle" class="music-toggle" type="button" aria-pressed="false">♫ <span>Play music</span></button></div>
+  </header>
+
+  <main class="layout">
+    <section class="intro">
+      <div class="eyebrow"><span></span> THE SEASON OF GIVING</div>
+      <h1>Make it merry.<br><em>Make it yours.</em></h1>
+      <p class="intro-copy">A little note, a little sparkle, and a whole lot of Christmas. Create a greeting worth keeping.</p>
+      <div class="steps"><span class="step-number">01</span> CREATE <i></i><span class="step-number">02</span> PERSONALISE <i></i><span class="step-number">03</span> SHARE THE JOY</div>
+    </section>
+
+    <section class="studio">
+      <aside class="panel">
+        <div class="panel-heading"><div><span class="eyebrow">YOUR WORKSHOP</span><h2>Card details</h2></div><span class="tiny-spark">✦</span></div>
+        <label for="toName">TO</label>
+        <input id="toName" type="text" maxlength="32" value="Someone special" placeholder="Who is it for?">
+        <label for="message">YOUR MESSAGE</label>
+        <textarea id="message" maxlength="180" rows="3">Wishing you a Christmas filled with warmth, wonder, and little moments of happiness. May the new year bring beautiful beginnings!</textarea>
+        <div class="label-row"><label>CARD STYLE</label><span class="micro">PICK YOUR MOOD</span></div>
+        <div class="themes">
+          <button class="theme active" data-theme="evergreen" type="button"><span class="swatch evergreen"></span><span>Evergreen</span></button>
+          <button class="theme" data-theme="noel" type="button"><span class="swatch noel"></span><span>Noël</span></button>
+          <button class="theme" data-theme="frost" type="button"><span class="swatch frost"></span><span>Frosted</span></button>
+        </div>
+        <div class="label-row"><label for="accent">ACCENT COLOUR</label><span class="micro">MAKE IT PERSONAL</span></div>
+        <div class="color-row"><input id="accent" type="color" value="#e8c77b"><span>Choose your own highlight</span></div>
+
+        <div class="label-row decoration-heading"><label>PLACE DECORATIONS</label><span class="micro">YOU CHOOSE WHERE</span></div>
+        <p class="placement-help">Choose an element, then click anywhere on the card to place it.</p>
+        <div class="stickers">
+          <button data-sticker="⭐" type="button" title="Star">⭐</button><button data-sticker="❄" type="button" title="Snowflake">❄</button><button data-sticker="🎄" type="button" title="Tree">🎄</button><button data-sticker="🎁" type="button" title="Gift">🎁</button><button data-sticker="🔔" type="button" title="Bell">🔔</button>
+        </div>
+        <div class="placement-status" id="placementStatus" aria-live="polite">No decoration selected</div>
+        <button class="clear" id="clearStickers" type="button">↺ &nbsp; Clear decorations</button>
+      </aside>
+
+      <section class="preview-area">
+        <div class="preview-top"><div><span class="eyebrow">LIVE PREVIEW</span><h2>Your Christmas card</h2></div><span class="live"><b></b> LIVE</span></div>
+        <article class="card evergreen" id="card" aria-label="Christmas greeting card preview">
+          <div class="card-grain"></div><div class="corner corner-tl"></div><div class="corner corner-br"></div>
+          <div class="card-topline"><span>✳ &nbsp; SEASON'S GREETINGS</span><span>NO. 025</span></div>
+          <div class="card-art" aria-hidden="true">
+            <div class="moon"></div>
+            <div class="starfield">✦　 ·　 ✧　　 ✦　　·　✧</div>
+            <svg class="christmas-tree" viewBox="0 0 340 390" role="img" aria-label="Decorated illustrated Christmas tree">
+              <defs>
+                <linearGradient id="treeGreen" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#287958"/><stop offset="1" stop-color="#0b382a"/></linearGradient>
+                <linearGradient id="trunkWood" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#9c6844"/><stop offset="1" stop-color="#593b2c"/></linearGradient>
+                <filter id="treeShadow" x="-30%" y="-30%" width="160%" height="170%"><feGaussianBlur stdDeviation="7"/></filter>
+              </defs>
+              <ellipse cx="170" cy="359" rx="105" ry="13" fill="#001b14" opacity=".38" filter="url(#treeShadow)"/>
+              <path d="M170 43 L72 177 H126 L45 278 H123 L25 344 H315 L217 278 H295 L214 177 H268 Z" fill="#0b3025" opacity=".52" transform="translate(8 8)"/>
+              <path d="M170 38 L91 160 H137 L61 250 H130 L34 329 H306 L210 250 H279 L203 160 H249 Z" fill="url(#treeGreen)" stroke="#4b9a70" stroke-opacity=".35" stroke-width="2"/>
+              <path d="M170 38 L170 329 M91 160 Q170 193 249 160 M61 250 Q170 290 279 250" fill="none" stroke="#77b18a" stroke-opacity=".17" stroke-width="3"/>
+              <path d="M156 328 H184 V376 H156 Z" fill="url(#trunkWood)"/>
+              <path d="M170 53 L170 319" stroke="#a8d0a7" stroke-opacity=".16" stroke-width="2" stroke-dasharray="3 8"/>
+              <path d="M104 181 Q170 224 236 181 M76 270 Q170 315 264 270" fill="none" stroke="#d5b66e" stroke-width="4" stroke-linecap="round"/>
+              <path d="M104 181 Q170 224 236 181 M76 270 Q170 315 264 270" fill="none" stroke="#f1d997" stroke-width="1.2" stroke-dasharray="2 9"/>
+              <g fill="#e8c77b" stroke="#fff0c1" stroke-width="1.5">
+                <circle cx="132" cy="195" r="8"/><circle cx="207" cy="205" r="7"/><circle cx="92" cy="275" r="7"/><circle cx="248" cy="278" r="8"/>
+              </g>
+              <g fill="#c95d55" stroke="#f2b0a0" stroke-width="1.3"><circle cx="173" cy="241" r="8"/><circle cx="145" cy="294" r="7"/></g>
+              <g fill="#e9eee0"><circle cx="190" cy="174" r="5"/><circle cx="113" cy="250" r="5"/><circle cx="226" cy="305" r="5"/></g>
+              <path d="M170 8 L176 27 L196 27 L180 39 L186 58 L170 46 L154 58 L160 39 L144 27 L164 27 Z" fill="#f4d47f" stroke="#fff0bf" stroke-width="1.5"/>
+              <circle cx="170" cy="33" r="4" fill="#fff8d8"/>
+            </svg>
+            <div class="snow snow-one"></div><div class="snow snow-two"></div><div class="snow snow-three"></div>
+          </div>
+          <div class="card-copy">
+            <div class="mini-rule"><span></span> FOR <span></span></div>
+            <div class="recipient" id="previewName">Someone special</div>
+            <h3>Merry<br><em>Christmas</em></h3>
+            <p id="previewMessage">Wishing you a Christmas filled with warmth, wonder, and little moments of happiness. May the new year bring beautiful beginnings!</p>
+            <div class="signature">WITH LOVE <span>✦</span></div>
+          </div>
+          <div class="sticker-layer" id="stickerLayer" aria-label="Your placed decorations"></div>
+          <div class="card-bottom"><span>PEACE · LOVE · JOY</span><span>✳</span><span>DECEMBER 25</span></div>
+        </article>
+        <div class="actions"><button class="download" id="download" type="button">↓ &nbsp; Download your card</button><button class="reset" id="reset" type="button">Reset</button></div>
+        <p class="hint">Select a decoration, then click its exact position on the card. ✨</p>
+      </section>
+    </section>
+    <footer>MADE WITH <span>♥</span> AND A LITTLE CHRISTMAS MAGIC <span class="footer-star">✳</span></footer>
+  </main>
+  <audio id="backgroundMusic" loop preload="none"><source src="assets/music/Christmas Quiz Wonderland.mp3" type="audio/mpeg"></audio>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
